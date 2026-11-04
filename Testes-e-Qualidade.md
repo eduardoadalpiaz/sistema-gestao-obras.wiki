@@ -49,6 +49,7 @@ A prova está na aba **Actions** (execuções vermelha e verde em sequência) e 
 | Painel com dados reais | Os cartões e gráficos do painel passam a ser calculados das obras cadastradas |
 | Gráfico do painel no celular | O eixo dos nomes das obras deixa de reservar espaço em dobro e cabe em tela de celular |
 | Acessibilidade | Teste que audita as 9 telas com axe-core; corrige botões de ícone e filtros sem nome acessível |
+| Contraste de cor | Teste que barra cores de texto abaixo de 4,5:1; medição real no Chromium foi de 78 falhas para 0 nas 9 telas |
 | Teste de carga | Script que simula usuários simultâneos, com cálculo de latência e trava contra rodar fora do computador local |
 | Administrador inicial | Script que cria o primeiro admin sem senha padrão |
 | Métricas | Rota `/metrics` com prom-client |

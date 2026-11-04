@@ -33,7 +33,7 @@ O sistema guarda dados pessoais mínimos (nome, e-mail, telefone). Há política
 
 ## Acessibilidade (WCAG)
 
-As 9 telas passam por uma auditoria automática (axe-core) a cada pull request: botões de ícone e filtros têm nome acessível. Contraste de cor e leitor de tela real não foram auditados.
+As 9 telas passam por uma auditoria automática (axe-core) a cada pull request: botões de ícone e filtros têm nome acessível. O contraste de cor foi medido em navegador real (Chromium) nas 9 telas, no desktop e no celular, com 0 falhas no nível AA (4,5:1); um teste automático barra as cores de texto abaixo desse mínimo. Leitor de tela real não foi auditado.
 
 ## Licenças
 
@@ -49,4 +49,4 @@ O usuário logado (sem senha) fica no `localStorage` para manter a sessão após
 
 ## Pendências assumidas
 
-Backup automatizado, alertas automáticos de observabilidade, auditoria de contraste de cor e cookie `httpOnly`.
+Backup automatizado, alertas automáticos de observabilidade, auditoria com leitor de tela real e cookie `httpOnly`.
