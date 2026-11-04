@@ -20,6 +20,7 @@ Aplicação web para acompanhar obras de uma incorporadora (Dal Piaz Incorporado
 | [Observabilidade](Observabilidade) | Métricas (Prometheus) e painéis (Grafana) |
 | [Testes e Qualidade](Testes-e-Qualidade) | Testes, TDD, análise estática (SonarQube) e CI |
 | [Segurança e Conformidade](Seguranca-e-Conformidade) | Controles implementados e pendências |
+| [Privacidade e LGPD](Privacidade-LGPD) | Dados pessoais, política e fluxo do pedido do titular |
 | [Decisões Técnicas](Decisoes-Tecnicas) | Por que cada tecnologia foi escolhida |
 
 ## Stack

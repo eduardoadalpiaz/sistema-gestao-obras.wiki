@@ -1,0 +1,23 @@
+flowchart LR
+  ADM([Administrativo]) --- UC1
+  ENG([Engenheiro]) --- UC1
+  MES([Mestre de Obras]) --- UC3
+  VIS([Visualizador]) --- UC5
+  DON([Dono]) --- UC5
+  DON --- UC6
+  TI([TI]) --- UC7
+  ADM --- UC7
+  subgraph Sistema
+    UC0[Entrar no sistema]
+    UC1[Gerenciar obras e etapas]
+    UC2[Registrar gastos e comprovantes]
+    UC3[Atualizar andamento da etapa]
+    UC4[Gerenciar documentos e validade]
+    UC5[Consultar painel e obras]
+    UC6[Gerar relatórios PDF/Excel]
+    UC7[Gerenciar usuários]
+  end
+  ADM --- UC2
+  ADM --- UC4
+  ENG --- UC2
+  ENG --- UC4

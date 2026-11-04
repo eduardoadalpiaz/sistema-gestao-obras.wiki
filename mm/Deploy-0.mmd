@@ -1,0 +1,8 @@
+flowchart LR
+  P[git push main] --> CI["CI: testes back + front,<br/>cobertura, build, imagens Docker"]
+  CI -->|sucesso| DP["Deploy: SSH na VM"]
+  DP --> S["sobe o staging<br/>(docker-compose.staging.yml)"]
+  S --> SH["confere /api/health do staging"]
+  SH -->|saudável| G["atualiza a produção<br/>(docker compose up -d --build)"]
+  G --> H["/api/health"]
+  SH -.->|falhou| X["deploy para aqui:<br/>produção intacta"]

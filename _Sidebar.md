@@ -10,4 +10,5 @@
 - [Observabilidade](Observabilidade)
 - [Testes e Qualidade](Testes-e-Qualidade)
 - [Segurança e Conformidade](Seguranca-e-Conformidade)
+- [Privacidade e LGPD](Privacidade-LGPD)
 - [Decisões Técnicas](Decisoes-Tecnicas)

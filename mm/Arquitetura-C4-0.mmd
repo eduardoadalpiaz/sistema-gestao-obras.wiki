@@ -1,0 +1,10 @@
+flowchart TB
+  U["Usuários da incorporadora<br/>(6 perfis)"]
+  S["Sistema de Gestão de Obras<br/>web app"]
+  V["ViaCEP<br/>consulta de endereço"]
+  M["Google Maps<br/>mapa da obra"]
+  G["Google Gemini API<br/>análise por IA"]
+  U -->|HTTPS, navegador| S
+  S -.->|CEP, do navegador| V
+  S -.->|iframe| M
+  S -->|prompt, pelo servidor| G

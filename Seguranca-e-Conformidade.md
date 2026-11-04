@@ -29,7 +29,7 @@ Controle de acesso, criptografia, injeção, autenticação e configuração seg
 
 ## LGPD
 
-O sistema guarda dados pessoais mínimos (nome, e-mail, telefone). Pendências: política de privacidade publicada, fluxo formal para exclusão/exportação a pedido do titular e registro de base legal.
+O sistema guarda dados pessoais mínimos (nome, e-mail, telefone). Há política de privacidade pública (`/privacidade`) e fluxo para exportar, anonimizar ou excluir os dados a pedido do titular, só para o perfil Administrativo. Detalhes em [Privacidade e LGPD](Privacidade-LGPD). Pendência: inventário formal de tratamento.
 
 ## Acessibilidade (WCAG)
 
@@ -49,4 +49,4 @@ O usuário logado (sem senha) fica no `localStorage` para manter a sessão após
 
 ## Pendências assumidas
 
-Backup automatizado, alertas automáticos de observabilidade, auditoria de contraste de cor, política de privacidade e cookie `httpOnly`.
+Backup automatizado, alertas automáticos de observabilidade, auditoria de contraste de cor e cookie `httpOnly`.

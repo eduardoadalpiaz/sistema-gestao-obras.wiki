@@ -1,0 +1,9 @@
+flowchart LR
+  R["Rotas<br/>auth, users, obras, etapas,<br/>gastos, documentos, ia"] --> MW
+  MW["Middlewares<br/>rate limit, authenticate,<br/>requireRole, errorHandler"]
+  R --> REPO["repo.js<br/>CRUD genérico + whitelist<br/>de colunas"]
+  REPO --> PG[(PostgreSQL)]
+  R --> RT["realtime.js<br/>SSE com debounce 300 ms"]
+  R --> UP["Validação de upload<br/>magic bytes, ≤ 6 MB"]
+  R --> AUD["Auditoria e notificações"]
+  AUD --> PG

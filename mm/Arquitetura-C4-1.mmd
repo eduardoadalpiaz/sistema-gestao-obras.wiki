@@ -1,0 +1,11 @@
+flowchart TB
+  B["Navegador<br/>React SPA"]
+  subgraph VM["Azure VM — Docker Compose"]
+    W["web — Caddy 2<br/>HTTPS automático, serve o build React,<br/>proxy /api/*"]
+    A["api — Node 22 + Express<br/>porta 3001, JWT, regras de negócio, SSE"]
+    D[("db — PostgreSQL 16<br/>volume persistente")]
+  end
+  B -->|HTTPS 443| W
+  W -->|"/api/* (sem buffer p/ SSE)"| A
+  A -->|SQL parametrizado| D
+  A -->|HTTPS| G["Gemini API"]

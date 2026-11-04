@@ -1,0 +1,12 @@
+sequenceDiagram
+  actor E as Engenheiro
+  actor M as Mestre de Obras
+  participant S as Sistema
+  E->>S: Cria obra (CEP, área, pavimentos, complexidade)
+  S-->>E: Endereço via ViaCEP + prazo estimado
+  E->>S: Cadastra etapas
+  M->>S: Atualiza andamento da etapa (0–100%)
+  S->>S: Andamento da obra = média das etapas
+  S->>S: Compara real × esperado (tolerância 12)
+  S-->>E: Situação "No Prazo" ou "Atrasada"
+  S-->>E: Atualização em tempo real (SSE) + auditoria
