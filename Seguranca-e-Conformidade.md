@@ -33,7 +33,7 @@ O sistema guarda dados pessoais mínimos (nome, e-mail, telefone). Pendências: 
 
 ## Acessibilidade (WCAG)
 
-Rótulos e papéis foram revisados em partes (formulário de usuários). Não houve auditoria formal.
+As 9 telas passam por uma auditoria automática (axe-core) a cada pull request: botões de ícone e filtros têm nome acessível. Contraste de cor e leitor de tela real não foram auditados.
 
 ## Licenças
 
@@ -49,4 +49,4 @@ O usuário logado (sem senha) fica no `localStorage` para manter a sessão após
 
 ## Pendências assumidas
 
-Backup automatizado, alertas automáticos de observabilidade, auditoria de acessibilidade, política de privacidade e cookie `httpOnly`.
+Backup automatizado, alertas automáticos de observabilidade, auditoria de contraste de cor, política de privacidade e cookie `httpOnly`.

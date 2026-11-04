@@ -40,9 +40,9 @@ Situação: Feito · Parcial · Futuro
 | RNF07 | Cabeçalhos de segurança HTTP | Feito |
 | RNF08 | Publicado na internet com HTTPS (Azure + Caddy/Let's Encrypt) | Feito |
 | RNF09 | Deploy automático após CI verde (GitHub Actions → SSH) | Feito |
-| RNF10 | Interface responsiva (celular e desktop) | Parcial |
-| RNF11 | Acessibilidade (WCAG) | Parcial: rótulos e papéis revisados em partes; sem auditoria formal |
-| RNF12 | Desempenho: compressão HTTP, atualização incremental por SSE | Parcial: sem teste de carga |
+| RNF10 | Interface responsiva (celular e desktop) | Feito: telas conferidas em 375 px, 768 px e 1280 px, sem rolagem lateral; no celular o menu vira botão e as listas viram cartões |
+| RNF11 | Acessibilidade (WCAG) | Feito para nomes e rótulos: auditoria automática com axe-core nas 9 telas (teste no CI); contraste de cor não auditado (ver [Testes e Qualidade](Testes-e-Qualidade)) |
+| RNF12 | Desempenho: compressão HTTP, atualização incremental por SSE e teste de carga | Feito: script `backend/scripts/teste-carga.js`; resultados e limite conhecido em [Testes e Qualidade](Testes-e-Qualidade) |
 | RNF13 | Testes automatizados: back ≥ 75%, front ≥ 25% de linhas, exigidos no CI | Feito |
 | RNF14 | Backup do banco | Parcial: scripts de backup, download e restauração em `scripts/` (restauração testada em banco descartável); cópia externa planejada |
 | RNF15 | Observabilidade (métricas e painéis) | Feito: Prometheus + Grafana em produção; `/metrics` não é público (ver [Observabilidade](Observabilidade)) |
