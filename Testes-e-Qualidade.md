@@ -4,8 +4,8 @@
 
 | Item | Resultado |
 |---|---|
-| Testes do back-end | 179 (node:test, PostgreSQL real), cobertura de linhas **98%** (mínimo no CI: 75%) |
-| Testes do front-end | 120 (Vitest + Testing Library), cobertura de linhas acima de **50%** (mínimo no CI: 25%) |
+| Testes do back-end | 199 (node:test, PostgreSQL real), cobertura de linhas **96,9%** (mínimo no CI: 75%) |
+| Testes do front-end | 133 (Vitest + Testing Library), cobertura de linhas **68,4%** (3260 de 4768; mínimo no CI: 25%) |
 | Análise estática (SonarQube Cloud) | Security **A**, Reliability **A**, Maintainability **A**; Quality Gate "Sonar way" aprovado |
 | Integração contínua | GitHub Actions em todo pull request e push na `main`; deploy só com CI verde |
 
@@ -115,6 +115,6 @@ Cada pull request roda o back-end (com PostgreSQL de serviço e cobertura mínim
 
 ## Limitações assumidas
 
-- Telas grandes do front têm pouca cobertura de interface (partes sem teste de interação, mesmo com a cobertura de linhas acima de 50%).
+- Telas grandes do front têm pouca cobertura de interface (partes sem teste de interação, mesmo com a cobertura de linhas em 68,4%).
 - O teste de carga foi feito em computador de desenvolvimento, não na VM da Azure.
 - Cobertura não enviada ao painel do Sonar.
