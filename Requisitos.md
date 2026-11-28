@@ -26,6 +26,8 @@ Situação: Feito · Parcial · Futuro
 | RF18 | Notificações por e-mail | Futuro |
 | RF19 | Atualização em tempo real entre usuários (SSE) | Feito |
 | RF20 | Análise da obra por IA (Gemini) — extra | Feito |
+| RF21 | Datas em ordem: o término não pode vir antes do início (obra, etapa e documento), conferido na API e nos formulários | Feito |
+| RF22 | Etapa não concluída com o término previsto já vencido aparece como "Atrasada" nos alertas, no relatório de atrasos e no cronograma | Feito |
 
 ## Não funcionais
 

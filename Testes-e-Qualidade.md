@@ -23,7 +23,7 @@ cd backend && DATABASE_URL=postgres://postgres:postgres@localhost:5432/obras_tes
 
 ## Front-end (Vitest + Testing Library)
 
-- Cobrem cálculos (prazo, status, prazos de documentos), contexto, API, upload, telas principais (login, menu por perfil, histórico), o formulário de usuários e a auditoria de acessibilidade das 9 telas (axe-core).
+- Cobrem cálculos (prazo, status, prazos de documentos), contexto, API, upload, telas principais (login, menu por perfil, histórico), os formulários de usuários e de datas (obra, etapa e documento) e a auditoria de acessibilidade das 9 telas (axe-core).
 - A cobertura do front é menor porque as telas grandes (obras, gastos, documentos, cronograma) têm poucos testes de interface. Isso é uma limitação assumida.
 
 ```bash
@@ -62,6 +62,8 @@ A prova está na aba **Actions** (execuções vermelha e verde em sequência) e 
 | Caddy sem root | Teste de que o container usa usuário comum, com permissão para as portas 80 e 443 |
 | Ambiente de staging | Testes que leem o compose do staging, o Caddyfile e o deploy: banco e segredos separados, sem porta pública, staging antes da produção |
 | Documentação | README e guia de contribuição exigidos por teste (links, ambientes, como rodar e testar) |
+| Textos das telas | Teste que varre as telas e barra "Email" sem hífen; título do login só "Gestão de Obras" |
+| Datas | Término antes do início recusado na API (obra, etapa e documento) e bloqueado nos formulários; etapa vencida aparece como "Atrasada" |
 
 **Refatorações sem mudança de comportamento** (rótulos de formulário ligados aos campos, `void` em promessas, `Number.parseInt`/`parseFloat`, botões de upload) foram protegidas pelos testes que já existiam, sem teste vermelho próprio.
 
