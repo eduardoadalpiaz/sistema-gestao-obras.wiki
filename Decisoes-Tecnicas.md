@@ -23,7 +23,7 @@
 ## Trade-offs conhecidos
 
 - Uma única VM: sem alta disponibilidade (aceitável para o escopo).
-- Backup manual.
+- Backup diário automático com cópia no Azure Blob Storage; a restauração em produção continua manual.
 - Observabilidade sem alertas automáticos: o painel precisa ser consultado.
 - Estado do front concentrado em um contexto grande (1159 linhas), a refatorar.
 - Deploy reconstrói na própria VM (curta indisponibilidade).

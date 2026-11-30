@@ -49,4 +49,4 @@ O usuário logado (sem senha) fica no `localStorage` para manter a sessão após
 
 ## Pendências assumidas
 
-Backup automatizado, alertas automáticos de observabilidade, auditoria com leitor de tela real e cookie `httpOnly`.
+Alertas automáticos de observabilidade, auditoria com leitor de tela real e cookie `httpOnly`.

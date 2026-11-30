@@ -69,6 +69,21 @@ Os scripts ficam em `scripts/` e a pasta `backups/` fica fora do GitHub (tem dad
 ./scripts/restaurar-backup.sh backups/obras-AAAAMMDD-HHMMSS.sql.gz
 ```
 
+### Cópia externa no Azure
+
+Todo dia às 03:00 o cron da VM roda `backup-banco.sh`. Depois de gravar o backup local, o script envia o arquivo para o container privado `backups` da Storage Account `dalpiazobrasbkp` (LRS, mesma região da VM).
+
+- A VM se autentica pela identidade gerenciada, com a função *Storage Blob Data Contributor*. Não há chave de conta, SAS nem senha no servidor.
+- Uma regra de ciclo de vida apaga do Azure os backups com mais de 14 dias. Localmente ficam os 14 mais novos.
+- Se o envio falhar, o script avisa no log e termina com erro; o backup local continua gravado.
+
+```bash
+# na VM: baixa do Azure o backup mais novo (pasta backups/azure)
+./scripts/baixar-backup-azure.sh
+```
+
+A restauração a partir do Azure foi testada num banco descartável.
+
 A restauração no banco de verdade exige a opção `--producao` e a confirmação digitada `RESTAURAR`. Ela roda numa transação única: se algo falhar, nada fica pela metade.
 
 ## Rollback

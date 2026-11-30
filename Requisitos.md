@@ -46,7 +46,7 @@ Situação: Feito · Parcial · Futuro
 | RNF11 | Acessibilidade (WCAG) | Feito: auditoria automática com axe-core nas 9 telas, a cada pull request (botões e filtros com nome acessível); contraste de cor medido com axe-core no Chromium (nível AA, 4,5:1): 0 falhas nas 9 telas, no desktop e no celular, e um teste automático barra as cores abaixo do mínimo (ver [Testes e Qualidade](Testes-e-Qualidade)) |
 | RNF12 | Desempenho: compressão HTTP, atualização incremental por SSE e teste de carga | Feito: script `backend/scripts/teste-carga.js`; resultados e limite conhecido em [Testes e Qualidade](Testes-e-Qualidade) |
 | RNF13 | Testes automatizados: back ≥ 75%, front ≥ 25% de linhas, exigidos no CI | Feito |
-| RNF14 | Backup do banco | Parcial: scripts de backup, download e restauração em `scripts/` (restauração testada em banco descartável); cópia externa planejada |
+| RNF14 | Backup do banco | Atendido: backup diário (cron 03:00) com cópia no Azure Blob Storage via identidade gerenciada, retenção de 14 dias, restauração testada em banco descartável |
 | RNF15 | Observabilidade (métricas e painéis) | Feito: Prometheus + Grafana em produção; `/metrics` não é público (ver [Observabilidade](Observabilidade)) |
 | RNF16 | Análise estática de código | Feito: SonarQube Cloud: Security A, Reliability A, Maintainability A (ver [Testes e Qualidade](Testes-e-Qualidade)) |
 | RNF17 | Processo de desenvolvimento: TDD nas mudanças de comportamento, CI obrigatório e merge só com checks verdes | Feito |
